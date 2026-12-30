@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "حصن فيدورا",
+  "short_name": "حصن فيدورا",
+  "description": "لوحة تحكم حصن فيدورا لإدارة سياسات الحماية وتوليد مثبّت النظام.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0B111B",
+  "theme_color": "#0B111B",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
